@@ -1,0 +1,44 @@
+/*
+ * We're Overriding themes/terminal/assets/css/fonts.css by self hosted fonts.
+ * Pitagon Sans, from Fontsource, files in static/fonts/.
+ * Font-family is applied in static/style.css, which the theme loads last.
+ */
+@font-face {
+  font-family: 'Pitagon Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/pitagon-sans-latin-400-normal.woff2") format('woff2');
+}
+
+@font-face {
+  font-family: 'Pitagon Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/pitagon-sans-latin-600-normal.woff2") format('woff2');
+}
+
+@font-face {
+  font-family: 'Pitagon Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/pitagon-sans-latin-700-normal.woff2") format('woff2');
+}
+
+@font-face {
+  font-family: 'Pitagon Sans Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/pitagon-sans-mono-latin-400-normal.woff2") format('woff2');
+}
+
+@font-face {
+  font-family: 'Pitagon Sans Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/pitagon-sans-mono-latin-500-normal.woff2") format('woff2');
+}

@@ -1,0 +1,5 @@
+.gram
+resources/_gen/
+.hugo_build.lock
+public/
+content/showcase.md

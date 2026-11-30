@@ -1,0 +1,42 @@
+/*
+ * We're overriding!!!. The theme's head.html loads
+ * this file after all of its own stylesheets.
+ */
+
+:root {
+  --font-family: 'Pitagon Sans', 'Pitagon Sans Text', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-family-mono: 'Pitagon Sans Mono', ui-monospace, Menlo, Consolas, monospace;
+  --font-family-serif: 'Pitagon Serif', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --background: #f1f2df;
+  --foreground: #232323;
+  --accent: #6F7769;
+  --radius: 0;
+  --font-size: 1.2rem;
+  --line-height: 1.54em;
+}
+
+/*:root {
+  --background: #f1f2df;
+  --foreground: #232323;
+  --accent: #6F7769;
+  --radius: 0;
+  --font-size: 1.2rem;
+  --line-height: 1.54em;
+}*/
+
+/* List everything that needs to be overridden because they do not inherit. */
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-family);
+}
+
+/* Forcing the code to have this font too because the theme also forces. */
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--font-family-mono) !important;
+}

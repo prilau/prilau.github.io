@@ -9,16 +9,16 @@ My research interests lie in method development in phylogenetics. For my PhD the
 
 
 
-## Trait Evolution in Ruminants
+### Trait Evolution in Ruminants
 How different do they look if they eat different things and fight in different ways?
 
-## Modeling Within-species Variance
+### Modeling Within-species Variance
 Is this a nuance or a focal parameter?
 
 
-## The state-dependent Ornstein–Uhlenbeck Process
+### The state-dependent Ornstein–Uhlenbeck Process
 Joint inference is better!!!!
 
 
-## Phylogenetics of Hawaiian _Doryopteris_
+### Phylogenetics of Hawaiian _Doryopteris_
 Dory in Hawaii is a mess and we try to sort things out.
